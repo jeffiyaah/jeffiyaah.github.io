@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | B.Tech Computer Science Student</title>
+    <meta name="description" content="Portfolio of a 2nd year B.Tech Computer Science student learning MERN Stack development">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ["Poppins", "sans-serif"],
+                    },
+                    colors: {
+                        primary: "#6366f1",
+                        secondary: "#8b5cf6",
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <head>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .progress-bar {
+            height: 8px;
+            border-radius: 4px;
+            background-color: #e2e8f0;
+        }
+        .progress-fill {
+            height: 100%;
+            border-radius: 4px;
+            background: linear-gradient(90deg, #6366f1 0%, #8b5cf6 100%);
+            transition: width 1s ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-sm z-10">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-xl font-semibold text-gray-800">Portfolio</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-primary transition">About</a>
+                    <a href="#education" class="text-gray-600 hover:text-primary transition">Education</a>
+                    <a href="#skills" class="text-gray-600 hover:text-primary transition">Skills</a>
+                    <a href="#status" class="text-gray-600 hover:text-primary transition">Status</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary transition">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <i class="fas fa-bars text-gray-600 text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    
+    <head>
+      <style>
+    .hero-bg {
+  background-image: url("https://i.postimg.cc/DZCxvYgV/Chat-GPT-Image-Dec-22-2025-09-08-18h-PM.png");
+   /* local image */
+  background-size: cover;        /* fills the screen */
+  background-position: center;   /* keeps focus centered */
+  background-repeat: no-repeat;
+  min-height: 100vh;              /* full screen height */
+}
+.hero-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7); /* 🔥 adjust darkness here */
+  z-index: 1;
+}
+
+/* keep content above overlay */
+.hero-bg > * {
+  position: relative;
+  z-index: 2;
+}
+
+    </style>
+    </head>
+    <section class="hero-bg text-white pt-32 pb-20 md:pt-40 md:pb-28"
+    >
+
+      
+        <div class="container mx-auto px-6 text-center animate-fade-in">
+            <div class="hero-profile mx-auto w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 
+          border-white shadow-lg mb-6 animate-slide-up">
+          
+  <img
+    src="https://i.postimg.cc/QCN0RFXK/Gemini-Generated-Image-ibyuf8ibyuf8ibyu.png"
+    alt="Profile picture"
+    class="w-full h-full object-cover"
+    loading="lazy"
+  
+
+</div>
+
+            </div>
+            <h1 class="text-3xl md:text-4xl font-bold mb-4 animate-slide-up" style="animation-delay: 0.2s">Jeffiya Jolly</h1>
+            <p class="text-xl md:text-2xl mb-8 animate-slide-up" style="animation-delay: 0.4s">B.Tech Computer Science Student | Aspiring Developer</p>
+            <div class="animate-slide-up" <head>
+  <style>
+   .hero-profile {
+  transition: box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+/* image zooms HARD */
+.hero-profile img {
+  transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* 🔥 Big zoom on hover */
+.hero-profile:hover img {
+  transform: scale(1.18);
+}
+
+/* subtle glow to support zoom */
+.hero-profile:hover {
+  box-shadow:
+    0 0 30px rgba(255, 255, 255, 0.5),
+    0 0 60px rgba(99, 102, 241, 0.7);
+}
+
+  </style>
+</head>
+
+                <a href="#contact" class="inline-block bg-white text-primary px-6 py-3 rounded-full font-medium shadow-md hover:shadow-lg transition duration-300">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    
+    <section id="about" class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">About Me</h2>
+            <div class="max-w-3xl mx-auto text-center">
+                <p class="text-lg text-gray-700 mb-6">
+                  Hello! I'm Jeffiya, a passionate Computer Science student with a keen interest in software development and emerging technologies. Currently pursuing my degree at College of Engineering Cherthala, I also specialize in full-stack development with a focus on creating intuitive user experiences.
+                  
+                    
+                </p>
+                <p class="text-lg text-gray-700">
+                    My journey in computer science has been exciting so far, and I'm constantly exploring new technologies to expand my skills. I enjoy solving problems and building projects that have real-world applications.
+                    
+                </p>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <!-- Education Section -->
+   
+    <section id="education" class="py-16 md:py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Education</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Education Card 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition-all duration-300 card-hover">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">B.Tech in Computer Science</h3>
+                    <p class="text-gray-600 mb-4">Second Year</p>
+                    <p class="text-gray-700">KTU University</p>
+                </div>
+                
+                <!-- Education Card 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition-all duration-300 card-hover">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+                    <p class="text-gray-600 mb-4">Self-Learning</p>
+                    <p class="text-gray-700">Online Courses & Projects</p>
+                </div>
+                
+                <!-- Education Card 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition-all duration-300 card-hover">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Higher Secondary</h3>
+                    <p class="text-gray-600 mb-4">Completed 2024</p>
+                    <p class="text-gray-700">TDHSS Thuravoor</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Skills & Learning</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4">Programming Basics</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>HTML</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>CSS</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>JavaScript</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>c programming</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Currently Learning (MERN Stack)</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="text-center p-4 bg-gray-50 rounded-lg">
+                            <i class="fab fa-react text-3xl text-blue-500 mb-2"></i>
+                            <p>React</p>
+                        </div>
+                        <div class="text-center p-4 bg-gray-50 rounded-lg">
+                            <i class="fab fa-node-js text-3xl text-green-500 mb-2"></i>
+                            <p>Node.js</p>
+                        </div>
+                        <div class="text-center p-4 bg-gray-50 rounded-lg">
+                            <i class="fas fa-database text-3xl text-green-600 mb-2"></i>
+                            <p>MongoDB</p>
+                        </div>
+                        <div class="text-center p-4 bg-gray-50 rounded-lg">
+                            <i class="fas fa-server text-3xl text-gray-600 mb-2"></i>
+                            <p>Express</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Status Section -->
+    <section id="status" class="py-16 md:py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">Current Status</h2>
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-md">
+                <div class="text-primary text-5xl mb-6">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-4">Student & Aspiring Developer</h3>
+                <p class="text-gray-700 mb-6">
+                    Currently in my second year of B.Tech Computer Science, actively learning web development technologies and preparing for future opportunities.
+                </p>
+                <p class="text-gray-700">
+                    Focused on building a strong foundation in full-stack development while exploring real-world applications through projects.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Get In Touch</h2>
+            <div class="max-w-md mx-auto">
+                <div class="grid grid-cols-1 gap-6">
+                    <a href="https://instagram.com/je_ffeeah" target="_blank" class="flex items-center p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition">
+                        <div class="bg-gradient-to-r from-pink-500 to-purple-500 text-white p-3 rounded-full mr-4">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-medium">Instagram</h3>
+                            <p class="text-gray-600 text-sm">@je_ffeeah</p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://wa.me/1234567890" target="_blank" class="flex items-center p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition">
+                        <div class="bg-green-500 text-white p-3 rounded-full mr-4">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-medium">WhatsApp</h3>
+                            <p class="text-gray-600 text-sm">+91 9072701646</p>
+                        </div>
+                    </a>
+                    
+                    <a href="mailto:yourmail@gmail.com"
+   class="flex items-center p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition">
+    
+    <div class="bg-blue-500 text-white p-3 rounded-full mr-4">
+        <i class="fas fa-envelope text-xl"></i>
+    </div>
+
+    <div>
+        <h3 class="font-medium">Email</h3>
+        <p class="text-gray-600 text-sm">jeffiyajolly123@gmail.com</p>
+    </div>
+</a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Jeffiya Jolly. All rights reserved.</p>
+           
+        </div="container mx-auto px-6 text-center">
+        <p class="mt-2 text-sm">Made with <span class="text-indigo-600">♥</span> by Jeffiya</p>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animate progress bars on scroll
+        const animateProgressBars = () => {
+            const progressBars = document.querySelectorAll('.progress-fill');
+            progressBars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 100);
+            });
+        };
+
+        // Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    if (entry.target.id === 'skills') {
+                        animateProgressBars();
+                    }
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        // Observe sections
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
